@@ -1,0 +1,6 @@
+{
+  "name": "Formula 1 2026 賽事總覽",
+  "description": "2026 世界一級方程式錦標賽完整資料庫：包含 11 支車隊陣容、賽車車款規格、動力單元馬力解析、24 站賽程與年度積分榜。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
